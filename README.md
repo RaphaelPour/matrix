@@ -1,6 +1,6 @@
 # Matrix
 
-Hypervisor based on KVM to dive into virtual realities written in Go.
+Hypervisor based on KVM to dive into virtual realities written in Go. The full journey can be discoverd in [this blog post](https://evilcookie.de/lets-build-a-hypervisor-with-kvm.html).
 
 ## :rocket: Getting started
 
