@@ -11,7 +11,7 @@ Hypervisor based on KVM to dive into virtual realities written in Go. The full j
 
 Run a bootable image directly:
 ```
-> task bin
+> make bin
 > ./matrix bin/boot_hlt.bin
 time=2025-06-26T13:00:30.430+02:00 level=INFO source=/home/rpour/dev/matrix/main.go:33 msg=matrix args="[./matrix bin/boot_hlt.bin]" go.version=go1.24.0 module=(devel)
 time=2025-06-26T13:00:30.431+02:00 level=INFO source=/home/rpour/dev/matrix/kvm.go:206 msg="kvm exit: guest halted" exit-reason=KVM_EXIT_HLT
